@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodies Resturant</title>
+     <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <header>
+    <h1><i class="fas fa-utensils"></i>Foodies Restaurant</h1>
+    <p>Delicious Food, Happy Mood</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Welcome to Our Restaurant</h2>
+    <button onclick="showMessage()">Order Now</button>
+  </section>
+
+  <section id="menu">
+    <h2>Our Menu</h2>
+
+    <div class="menu-container">
+
+      <div class="item">
+        <h3><i class="fas fa-hamburger"></i> Burger</h3>
+        <p>Juicy grilled burger</p>
+        <button onclick="addOrder('Burger')">Add</button>
+      </div>
+
+      <div class="item">
+        <h3><i class="fas fa-pizza-slice"></i> Pizza</h3>
+        <p>Cheesy delight pizza</p>
+        <button onclick="addOrder('Pizza')">Add</button>
+      </div>
+
+      <div class="item">
+        <h3><i class="fas fa-cake-candles"></i> Cake</h3>
+        <p>Delicious birthday cake</p>
+        <button onclick="addOrder('Cake')">Add</button>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: foodies@gmail.com</p>
+    <p>Phone: +92 300 1234567</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Foodies Restaurant</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
